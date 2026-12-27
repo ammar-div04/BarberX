@@ -1,0 +1,57 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C60D0F3A-119F-400D-9D5E-5A3389F233A2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{6AF62A22-AA03-4D8D-84E0-EF380AD0DB01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarberX.Domain", "src\BarberX.Domain\BarberX.Domain.csproj", "{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarberX.Application", "src\BarberX.Application\BarberX.Application.csproj", "{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarberX.Infrastructure", "src\BarberX.Infrastructure\BarberX.Infrastructure.csproj", "{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarberX.Api", "src\BarberX.Api\BarberX.Api.csproj", "{E140F246-CC7E-4071-B570-BF821B3F1381}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarberX.Tests", "tests\BarberX.Tests\BarberX.Tests.csproj", "{02CB5153-7543-4B95-A3D7-69759E213AB3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E140F246-CC7E-4071-B570-BF821B3F1381}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E140F246-CC7E-4071-B570-BF821B3F1381}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E140F246-CC7E-4071-B570-BF821B3F1381}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E140F246-CC7E-4071-B570-BF821B3F1381}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02CB5153-7543-4B95-A3D7-69759E213AB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02CB5153-7543-4B95-A3D7-69759E213AB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02CB5153-7543-4B95-A3D7-69759E213AB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02CB5153-7543-4B95-A3D7-69759E213AB3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0001} = {C60D0F3A-119F-400D-9D5E-5A3389F233A2}
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0002} = {C60D0F3A-119F-400D-9D5E-5A3389F233A2}
+		{1B7E2C10-5A41-4D0C-9E37-2F6B0D1A0003} = {C60D0F3A-119F-400D-9D5E-5A3389F233A2}
+		{E140F246-CC7E-4071-B570-BF821B3F1381} = {C60D0F3A-119F-400D-9D5E-5A3389F233A2}
+		{02CB5153-7543-4B95-A3D7-69759E213AB3} = {6AF62A22-AA03-4D8D-84E0-EF380AD0DB01}
+	EndGlobalSection
+EndGlobal

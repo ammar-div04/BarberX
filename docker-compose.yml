@@ -1,0 +1,28 @@
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "BarberX_Str0ng!Pass"
+    ports:
+      - "1433:1433"
+    volumes:
+      - barberx-sql:/var/opt/mssql
+
+  api:
+    build:
+      context: .
+      dockerfile: src/BarberX.Api/Dockerfile
+    depends_on:
+      - db
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__Default: "Server=db,1433;Database=BarberXDb;User Id=sa;Password=BarberX_Str0ng!Pass;TrustServerCertificate=True"
+      Jwt__Key: "docker-dev-key-change-me-at-least-32-characters"
+    ports:
+      - "8080:8080"
+    restart: on-failure
+
+volumes:
+  barberx-sql:
