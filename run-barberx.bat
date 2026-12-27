@@ -31,6 +31,6 @@ dotnet run --no-build --launch-profile https
 goto end
 :fail
 echo.
-echo   SOMETHING FAILED - take a screenshot of this window and send it to Claude.
+echo   SOMETHING FAILED - check the error messages above.
 :end
 pause
